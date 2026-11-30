@@ -1,4 +1,5 @@
 site_name: Libro de campo LPIC-1
 theme:
   name: material
-
+exclude_docs: |
+  clases/_plantilla/
