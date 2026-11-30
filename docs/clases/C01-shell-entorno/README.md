@@ -43,7 +43,7 @@
 ![uname con cada opción](../../evidencias/C01/01-uname.png)
 ![uname con -a](../../evidencias/C01/02-uname-a.png)
 ![type](../../evidencias/C01/03-type.png)
-![type](../../evidencias/C01/04-type2.png)
+![type](../../evidencias/C01/04-type-2.png)
 ![which](../../evidencias/C01/05-which.png)
 ![hash -r ](../../evidencias/C01/06-hash.png)
 ![hash -d ](../../evidencias/C01/07-hash-2.png)

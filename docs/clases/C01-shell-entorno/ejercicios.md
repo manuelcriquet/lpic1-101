@@ -11,7 +11,7 @@ uname -a
 ~~~
 
 ![uname con cada opción](../../evidencias/C01/01-uname.png)
-![uname con todas las opciones](../../evidencias/C01/02-uname-2.png)
+![uname con todas las opciones](../../evidencias/C01/02-uname-a.png)
 
 
 **Resultado:** cada campo de `uname -a` corresponde a una opción: Linux (`-s`), nombre del host (`-n`), versión del kernel (`-r`), texto de compilación `#1 SMP...` (`-v`), x86_64 (`-m`) y GNU/Linux (`-o`). 
